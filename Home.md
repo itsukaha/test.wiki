@@ -14,4 +14,4 @@ Wiki の確認
 
 <01.JPG>
 
-![リンクテキスト](directory02/02.JPG "タイトル")
+![リンクテキスト](directory02/02.JPG)
