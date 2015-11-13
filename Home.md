@@ -13,3 +13,5 @@ Wiki の確認
 <https://raw.githubusercontent.com/wiki/itsukaha/test/01.JPG>
 
 <01.JPG>
+
+![リンクテキスト](directory02/02.JPG "タイトル")
