@@ -25,3 +25,6 @@ Wiki の確認
 <01.JPG>
 
 ![リンクテキスト](directory02/02.JPG)
+
+![text](<https://raw.githubusercontent.com/wiki/itsukaha/test/01.JPG>)
+
