@@ -6,6 +6,8 @@ Wiki の確認
 
 [○でもリンク]<https://raw.githubusercontent.com/wiki/itsukaha/test/01.JPG>
 
+[○これもリンク](<https://raw.githubusercontent.com/wiki/itsukaha/test/01.JPG>)
+
 ![×1]<01.JPG>
 
 ![×2](01.JPG)
@@ -20,10 +22,8 @@ Wiki の確認
 
 ![×7](Directory 01/wiki/01.JPG)
 
-[×8](<https://raw.githubusercontent.com/wiki/itsukaha/test/01.JPG>)
+[×8]<01.JPG>
 
-[×9]<01.JPG>
-
-![×10](directory02/02.JPG)
+![×9](directory02/02.JPG)
 
 
