@@ -8,4 +8,8 @@ Wiki の確認
 
 ![相対パスで書きたい！](Directory 01/wiki/01.JPG)
 
+![相対パスで書きたい！](https://raw.githubusercontent.com/wiki/itsukaha/test/01.JPG)
+
+<https://raw.githubusercontent.com/wiki/itsukaha/test/01.JPG>
+
 <01.JPG>
