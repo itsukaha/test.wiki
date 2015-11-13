@@ -1,32 +1,29 @@
 Wiki の確認
 
-![aaa](01.JPG)
-
-![相対パスの画像]<01.JPG>
-
-![相対パスで書きたい！](01.JPG)
-
-![相対パスで書きたい！](<01.JPG>)
-
-![相対パスで書きたい！](wiki/01.jpg)
-
-![ttt](01.JPG "ttt")
-
-![ttt](directory02/01.JPG "ttt")
-
-![screen_shot01](img/screen_shot01.png "screen_shot01")
-
-![相対パスで書きたい！](Directory 01/wiki/01.JPG)
-
-![相対パスで書きたい！](https://raw.githubusercontent.com/wiki/itsukaha/test/01.JPG)
+![○絶対パス](https://raw.githubusercontent.com/wiki/itsukaha/test/01.JPG)
 
 <https://raw.githubusercontent.com/wiki/itsukaha/test/01.JPG>
 
-[text](<https://raw.githubusercontent.com/wiki/itsukaha/test/01.JPG>)
+[○でもリンク]<https://raw.githubusercontent.com/wiki/itsukaha/test/01.JPG>
 
-<01.JPG>
+![×1]<01.JPG>
 
-![リンクテキスト](directory02/02.JPG)
+![×2](01.JPG)
 
-![text](<https://raw.githubusercontent.com/wiki/itsukaha/test/01.JPG>)
+![×3](<01.JPG>)
+
+![×4](wiki/01.jpg)
+
+![×5](01.JPG "ttt")
+
+![×6](directory02/01.JPG "ttt")
+
+![×7](Directory 01/wiki/01.JPG)
+
+[×8](<https://raw.githubusercontent.com/wiki/itsukaha/test/01.JPG>)
+
+[×9]<01.JPG>
+
+![×10](directory02/02.JPG)
+
 
